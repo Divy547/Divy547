@@ -12,7 +12,7 @@ Multi-tenant webhook delivery service: transactional outbox, at-least-once deliv
 CLI that generates a standalone, fully configured NestJS backend in one command: `npx ironveil create my-api`.  
 `TypeScript` `Go`
 
-**[API Sentinel](https://github.com/Divy547/ApiSentinel)** · [live](https://api-sentinel-77or.vercel.app/)  
+**[API Sentinel](https://github.com/Divy547/ApiSentinel)** · [live](https://api-sentinel547.vercel.app/)  
 API testing and monitoring platform: automated request tests, uptime monitoring, failure detection, latency dashboard.  
 `TypeScript`
 
